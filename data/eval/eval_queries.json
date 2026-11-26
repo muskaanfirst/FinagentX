@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "AAPL",
+    "query": "market risk and competition",
+    "expected_keywords": ["risk", "competition", "volatility"]
+  },
+  {
+    "ticker": "TSLA",
+    "query": "volatility and investor caution",
+    "expected_keywords": ["volatility", "risk", "caution"]
+  },
+  {
+    "ticker": "RELIANCE.NS",
+    "query": "revenue growth and market risk",
+    "expected_keywords": ["revenue", "growth", "risk"]
+  }
+]

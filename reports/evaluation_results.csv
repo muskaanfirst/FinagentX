@@ -1,0 +1,4 @@
+ticker,query,normal_evidence_count,agentic_evidence_count,normal_keyword_coverage,agentic_keyword_coverage,normal_latency_seconds,agentic_latency_seconds,confidence_level,citation_valid,hallucination_score,final_report_available,agentic_error_count
+AAPL,market risk and competition,1,1,1.0,1.0,0.0479,1.1163,High,True,100,True,0
+TSLA,volatility and investor caution,1,1,1.0,1.0,0.0057,0.4468,High,True,100,True,0
+RELIANCE.NS,revenue growth and market risk,1,1,1.0,1.0,0.0054,0.6312,High,True,100,True,0

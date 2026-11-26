@@ -1,0 +1,11 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+.DS_Store
+.env
+*.py[cod]
+data/processed/chroma
+reports/evaluation_results.json
+reports/evaluation_results.csv
